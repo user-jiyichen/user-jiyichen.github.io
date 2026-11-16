@@ -9,7 +9,7 @@ redirect_from:
 
 I am a third-year Ph.D. student in Statistics at the University of Toronto, advised by [Radu Craiu](https://raducraiu.com/) and [Monica Alexander](https://www.monicaalexander.com/). I am also a [Doctoral Student Fellow at Data Sciences Institute (DSI)](https://datasciences.utoronto.ca/doctoral-student-fellowship/) and an Affiliate Researcher at [Vector Institute](https://vectorinstitute.ai/).
 
-I approach Bayes from a secular perspective, and treat it as both a computational problem and a form of scientific inference:
+I take a secular approach to Bayes, treating it as both a computational problem and a form of scientific inference:
 1. On the methodological side, I study scalable Bayesian computation, with particular interest in simulation-based methods, amortized inference, and its synergy with deep generative modeling.
 2. On the applied side, I care about developing tools that serve scientific discovery rather than merely decorate it. I develop probabilistic models that help domain experts extract decision-oriented understanding.
 
